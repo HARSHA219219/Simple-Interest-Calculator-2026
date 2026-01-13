@@ -1,0 +1,104 @@
+body {
+    width: 100%;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)) , url("WhatsApp\ Image\ 2024-09-06\ at\ 16.04.36_92952497.jpg");
+    background-position: center;
+    background-size: cover;
+    color: #F3B53A;
+    overflow-x: hidden;
+}
+h2 {
+    font: 10px;
+    color: #F3B53A;
+}
+#space {
+    margin-left: 50px;
+}
+html {
+    scroll-behavior: smooth;
+}
+.header {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)) , url("A-view-of-IIT-Gandhinagar-Campus.avif");
+    background-position: center;
+    background-size: cover;
+    overflow: visible;
+}
+#c_header {
+    display: flex;
+    justify-content: space-between;
+}
+#c_header ul {
+    display: flex;
+}
+#c_header ul li {
+    list-style-type: none;
+    margin-top: 20px;
+}
+#c_header ul li a {
+    color: white;
+    margin-right: 60px;
+    font-size: 25px;
+    text-decoration: none;
+}
+#c_header ul li a:hover {
+    color: #F3B53A;
+}
+
+#Heading {
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 50px;
+    color: white;
+}
+.mainconcept {
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-top: 2%;
+    border-style: solid;
+    border-color: #F3B53A;
+    padding: 2%;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 #F3B53A, 0 6px 20px 0 #F3B53A;
+    font-size: 20px;
+}
+.div2 {
+    border-style: solid;
+    border-color: white;
+    margin-left: 3%;
+    padding-left: 1%;
+    border-width: 3px;
+    border-color: #F3B53A;
+    color: white;
+    border-right: none;
+    border-top: none;
+    border-bottom: none;
+}
+.div3 {
+    margin-left: 5%;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+footer p {
+    margin: 1px;
+}
+footer ul{
+    list-style-type: none;
+    display: flex;
+    margin: 0px;
+}
+footer ul li {
+    margin: 5px;
+}
+footer ul li a {
+    color: white;
+    text-decoration: none;
+}

@@ -1,0 +1,100 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    outline: none;
+}
+body {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)) , url("WhatsApp\ Image\ 2024-09-06\ at\ 16.04.36_92952497.jpg");
+    background-position: center;
+    background-size: cover;
+    color: #F3B53A;
+    font-size: 30px;
+}
+#oyy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+}
+#oyy input {
+    border-style: solid;
+    height: 30px;
+    width: 250px;
+    padding-left: 5px;
+    font-size: 20px;
+}
+#oyy button{
+    width: 100px;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-right: 20px;
+}
+#amma {
+    margin-left: 353px;
+}
+#amma1 {
+    margin-left: 18px;
+}
+#amma2 {
+    margin-left: -80px;
+}
+#amma3 {
+    margin-left: 155px;
+}
+#amma4 {
+    margin-left: 130px;
+}
+#amma5 {
+    margin-left: 55px;
+}
+#ans1 {
+    margin-left: -75px;
+}
+#ans2 {
+    margin-left: -115px;
+}
+html {
+    scroll-behavior: smooth;
+}
+.header {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(4,9,30,0.7),rgba(4,9,30,0.7)) , url("A-view-of-IIT-Gandhinagar-Campus.avif");
+    background-position: center;
+    background-size: cover;
+    overflow: visible;
+}
+#c_header {
+    display: flex;
+    justify-content: space-between;
+}
+#c_header ul {
+    display: flex;
+}
+#c_header ul li {
+    list-style-type: none;
+    margin-top: 20px;
+}
+#c_header ul li a {
+    color: white;
+    margin-right: 60px;
+    font-size: 25px;
+    text-decoration: none;
+}
+#c_header ul li a:hover {
+    color: #F3B53A;
+}
+
+#Heading {
+    font-size: 30px;
+    margin-top: 20px;
+    margin-left: 50px;
+    color: white;
+}
